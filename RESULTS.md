@@ -393,9 +393,9 @@ LTV      STEADY EDDIE         LET GO
 ##  Contact & Questions
 
 For questions about this analysis or collaboration opportunities:
-- **Email:** ravi.soni@example.com
-- **LinkedIn:** [Ravi Soni](https://linkedin.com/in/your-profile)
-- **GitHub:** [@Rsoni44](https://github.com/your-username)
+- **Portfolio:** [rsoni44.github.io/ravi-portfolio](https://rsoni44.github.io/ravi-portfolio/)
+- **LinkedIn:** [Ravi Soni](https://www.linkedin.com/in/ravisoni4/)
+- **GitHub:** [@Rsoni44](https://github.com/Rsoni44)
 
 ---
 

@@ -363,8 +363,9 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Ravi Soni**
 
-- GitHub: [@Rsoni44](https://github.com/your-username)
-- LinkedIn: [Ravi Soni](https://linkedin.com/in/your-profile)
+- Portfolio: [rsoni44.github.io/ravi-portfolio](https://rsoni44.github.io/ravi-portfolio/)
+- GitHub: [@Rsoni44](https://github.com/Rsoni44)
+- LinkedIn: [Ravi Soni](https://www.linkedin.com/in/ravisoni4/)
 
 ---
 
