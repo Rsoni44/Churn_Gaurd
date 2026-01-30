@@ -1,0 +1,53 @@
+# ChurnGuard Configuration File
+# Update these values to match your GCP environment
+
+project:
+  name: "ChurnGuard"
+  version: "1.0.0"
+  description: "End-to-End Telco Churn Prediction on Vertex AI"
+
+gcp:
+  # REPLACE WITH YOUR GCP PROJECT ID
+  project_id: "your-gcp-project-id"
+  region: "us-central1"
+
+  # BigQuery Configuration
+  dataset_name: "telco_retention"
+  table_name: "raw_customers"
+
+  # Cloud Storage
+  bucket_prefix: "churn-models"
+
+model:
+  # Train/Test Split
+  test_size: 0.2
+  random_state: 42
+
+  # XGBoost Hyperparameters
+  xgboost:
+    n_estimators: 100
+    max_depth: 3
+    learning_rate: 0.1
+    eval_metric: "logloss"
+
+  # Random Forest Hyperparameters
+  random_forest:
+    n_estimators: 100
+    max_depth: 5
+    min_samples_split: 2
+    min_samples_leaf: 1
+
+ltv:
+  # BG/NBD Model Configuration
+  penalizer_coef: 0.1
+  time_horizon_months: 12
+
+deployment:
+  # Vertex AI Endpoint Configuration
+  endpoint_name: "churn-prediction-endpoint"
+  machine_type: "n1-standard-2"
+  min_replicas: 1
+  max_replicas: 1
+
+  # Serving Container
+  container_uri: "us-docker.pkg.dev/vertex-ai/prediction/sklearn-cpu.1-0:latest"
