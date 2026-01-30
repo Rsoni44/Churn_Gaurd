@@ -52,6 +52,7 @@ checkpoints/
 # Data
 data/
 *.csv
+!Telco-Customer-Churn.csv
 *.parquet
 *.json
 !config/*.json
